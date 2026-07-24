@@ -1,0 +1,8 @@
+ERROR MESSAGE: Unknown column 'Student.udise_data' in 'field list'
+STACK TRACE: Error
+    at Query.run (D:\Demo-testing-project\both\sms-restore\school-api\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at D:\Demo-testing-project\both\sms-restore\school-api\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.select (D:\Demo-testing-project\both\sms-restore\school-api\node_modules\sequelize\lib\dialects\abstract\query-interface.js:407:12)
+    at async Student.findAll (D:\Demo-testing-project\both\sms-restore\school-api\node_modules\sequelize\lib\model.js:1140:21)
+    at async exports.getAllStudents (D:\Demo-testing-project\both\sms-restore\school-api\src\controllers\studentController.js:192:26)

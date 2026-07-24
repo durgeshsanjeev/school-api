@@ -1,0 +1,7 @@
+Login attempt for Username: 'school1', length: 7
+Trimmed Username: 'school1'
+Password received length: 7
+Found User: id=3, role=school_admin, deletedAt=null
+Password match result: true
+Final Role Details: null
+Direct Permissions: {"fees":true,"exams":true,"leave":true,"roles":true,"staff":true,"tasks":true,"classes":true,"payroll":true,"reports":true,"id_cards":true,"settings":true,"students":true,"teachers":true,"timetable":true,"transport":true,"attendance":true,"result_cards":true,"push_notifications":true}
